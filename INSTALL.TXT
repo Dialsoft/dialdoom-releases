@@ -1,0 +1,62 @@
+DIALDOOM  Carrier Lost for The Major BBS v10              Install Guide  v0.1
+==============================================================================
+
+A real-time multiplayer first-person shooter in ANSI.
+By Marc (Dialsoft) and Claude (Anthropic AI).
+
+WHAT YOU NEED
+- The Major BBS v10 (default folder C:\BBSV10).
+- Nothing else.  DIALDOOM installs no runtimes and no registry entries.
+- Callers need ANSI turned on, in an 80x24 or larger window.
+
+OPTION A: INSTALLER (easiest)
+1. Shut the BBS down completely.
+2. Double-click DIALDOOM-v0.1-Setup.exe.
+   Windows may say "Windows protected your PC" because the file is new
+   and unsigned: click "More info", then "Run anyway".
+3. Check the folder (C:\BBSV10) and click Install.  The installer will
+   not continue while the BBS is running.
+4. Add DIALDOOM to a menu (see below) and start the BBS.
+
+OPTION B: ZIP
+1. Shut the BBS down completely.
+2. Unzip DIALDOOM-v0.1.zip into C:\BBSV10, keeping folders.
+3. Add DIALDOOM to a menu (see below) and start the BBS.
+
+ADD IT TO A MENU
+The BBS only loads a module while a Menu Tree page uses it.  Add a module
+page for "DIALDOOM Carrier Lost" (for example under your games menu).
+The audit trail shows DIALDOOM LOADED at startup.
+
+FILES
+In C:\BBSV10:          DIALDOOM.DLL, DIALDOOM.MDF, DIALDOOM.MSG
+In C:\BBSV10\DIALDOOM: DIALDOOM.TXT (this guide), DIALDOOM.RLN (release
+    notes), DIALUNIN.EXE (uninstaller).  Made by the game: DIALDOOM.HSC
+    (hall of fame), DIALDOMU.DAT (player stats), DIALDOOM.CFG (settings),
+    DIALDOOM.LOG (only if LOGFILE is on)
+
+PLAYING
+    Up / W        walk               SPACE / F    fire
+    Down / S      back up, stop      E / ENTER    open doors, use panels
+    Left / Right  turn               1 - 5, G     pick a weapon, next one
+    A / D         sidestep           M  TAB       map, scores
+    B             turn around        T            talk to everyone here
+    C             Cruise on/off      V            FINE or FAST view
+    Q             leave              ?  R         keys, redraw
+Find the green patch panel and press E to end a shift.
+
+SYSOP SETTINGS
+Holders of the CFGKEY key (default SYSOP) see on the game menu:
+    S  game rules        P  look and access        Z  wipe hall of fame
+Changes work at once.  The same settings have defaults in DIALDOOM.MSG.
+If walking stutters for callers, raise "Walk per key (ms)".  If the board
+feels slow, lower "Updates a second" or "Games at once".
+
+UNINSTALL
+Run C:\BBSV10\DIALDOOM\DIALUNIN.EXE with the BBS shut down.  Remove the
+menu page.
+
+CREDITS
+Carrier Lost (DIALDOOM) by Marc (Dialsoft) - idea, design and testing -
+and Claude (Anthropic AI) - code, builds and tests.  An original game: its
+engine, story, creatures, pictures and maps are its own.
