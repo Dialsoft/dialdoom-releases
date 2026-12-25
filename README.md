@@ -13,7 +13,7 @@ Every file it installs is prefixed `DIAL`; the installer works only inside your 
 - **DIALDOOM-vX.Y-Setup.exe**: double-click installer
 - **DIALDOOM-vX.Y.zip**: the same files to copy by hand
 
-v0.1 has not run on a live board yet: try it on a test system first.
+New in v0.2: ANSI music and stereo sound effects (SyncTERM, DialComm). Try it on a test system first.
 
 - [Release notes, every version](RELEASE_NOTES.md)
 - [Install guide](INSTALL.TXT)
