@@ -1,4 +1,4 @@
-DIALDOOM  Carrier Lost for The Major BBS v10              Install Guide  v0.2
+DIALDOOM  Carrier Lost for The Major BBS v10              Install Guide v0.2.1
 ==============================================================================
 
 A real-time multiplayer first-person shooter in ANSI.
@@ -6,12 +6,12 @@ By Marc (Dialsoft) and Claude (Anthropic AI).
 
 WHAT YOU NEED
 - The Major BBS v10 (default folder C:\BBSV10).
-- Nothing else.  DIALDOOM installs no runtimes and no registry entries.
+- Nothing else.  No runtimes; one entry in Settings > Apps.
 - Callers need ANSI turned on, in an 80x24 or larger window.
 
 OPTION A: INSTALLER (easiest)
 1. Shut the BBS down completely.
-2. Double-click DIALDOOM-v0.2-Setup.exe.
+2. Double-click DIALDOOM-v0.2.1-Setup.exe.
    Windows may say "Windows protected your PC" because the file is new
    and unsigned: click "More info", then "Run anyway".
 3. Check the folder (C:\BBSV10) and click Install.  The installer will
@@ -20,7 +20,7 @@ OPTION A: INSTALLER (easiest)
 
 OPTION B: ZIP
 1. Shut the BBS down completely.
-2. Unzip DIALDOOM-v0.2.zip into C:\BBSV10, keeping folders.
+2. Unzip DIALDOOM-v0.2.1.zip into C:\BBSV10, keeping folders.
 3. Add DIALDOOM to a menu (see below) and start the BBS.
 
 ADD IT TO A MENU
@@ -31,7 +31,8 @@ The audit trail shows DIALDOOM LOADED at startup.
 FILES
 In C:\BBSV10:          DIALDOOM.DLL, DIALDOOM.MDF, DIALDOOM.MSG
 In C:\BBSV10\DIALDOOM: DIALDOOM.TXT (this guide), DIALDOOM.RLN (release
-    notes), DIALUNIN.EXE (uninstaller).  Made by the game: DIALDOOM.HSC
+    notes), DIALMRG.EXE (keeps your DIALDOOM.MSG edits on an update),
+    DIALUNIN.EXE (uninstaller).  Made by the game: DIALDOOM.HSC
     (hall of fame), DIALDOMU.DAT (player stats), DIALDOOM.CFG (settings),
     DIALDOOM.LOG (only if LOGFILE is on)
 
@@ -62,7 +63,7 @@ If walking stutters for callers, raise "Walk per key (ms)".  If the board
 feels slow, lower "Updates a second" or "Games at once".
 
 UNINSTALL
-Run C:\BBSV10\DIALDOOM\DIALUNIN.EXE with the BBS shut down.  Remove the
+Settings > Apps > DIALDOOM > Uninstall, with the BBS shut down.  Remove the
 menu page.
 
 CREDITS
