@@ -1,14 +1,14 @@
 {
   "name": "DIALDOOM",
   "description": "Carrier Lost: a real-time multiplayer first-person shooter in ANSI for The Major BBS v10",
-  "version": "0.2.1",
-  "tag": "DIALDOOM-v0.2.1",
-  "published": "2026-12-25",
-  "setup": "https://github.com/Dialsoft/dialdoom-releases/releases/download/DIALDOOM-v0.2.1/DIALDOOM-v0.2.1-Setup.exe",
-  "setup_size": 384417,
-  "zip": "https://github.com/Dialsoft/dialdoom-releases/releases/download/DIALDOOM-v0.2.1/DIALDOOM-v0.2.1.zip",
-  "zip_size": 118687,
-  "release": "https://github.com/Dialsoft/dialdoom-releases/releases/tag/DIALDOOM-v0.2.1",
+  "version": "0.2.2",
+  "tag": "DIALDOOM-v0.2.2",
+  "published": "2026-12-26",
+  "setup": "https://github.com/Dialsoft/dialdoom-releases/releases/download/DIALDOOM-v0.2.2/DIALDOOM-v0.2.2-Setup.exe",
+  "setup_size": 384629,
+  "zip": "https://github.com/Dialsoft/dialdoom-releases/releases/download/DIALDOOM-v0.2.2/DIALDOOM-v0.2.2.zip",
+  "zip_size": 118992,
+  "release": "https://github.com/Dialsoft/dialdoom-releases/releases/tag/DIALDOOM-v0.2.2",
   "notes": "https://raw.githubusercontent.com/Dialsoft/dialdoom-releases/main/RELEASE_NOTES.md",
   "install": "https://raw.githubusercontent.com/Dialsoft/dialdoom-releases/main/INSTALL.TXT"
 }
